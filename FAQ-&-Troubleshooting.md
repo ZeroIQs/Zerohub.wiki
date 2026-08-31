@@ -31,7 +31,7 @@ Admin rights are required to:
 ---
 
 ### Q5: How do Live Auto-Updates work?
-When ZeroHub starts, it connects via TLS 1.2 to your official repository on GitHub (`ZeroIQs/Zerohub`). If a newer version is found, a **Crimson Red `⤓ Update Available! ➔`** button appears in the sidebar. Clicking it automatically downloads and relaunches the newest version.
+When ZeroHub starts, it connects via TLS 1.2 to the official repository on GitHub (`ZeroIQs/Zerohub`). If a newer version is found, a **Crimson Red `⤓ Update Available! ➔`** button appears in the sidebar. Clicking it automatically downloads and relaunches the newest version.
 
 ---
 
